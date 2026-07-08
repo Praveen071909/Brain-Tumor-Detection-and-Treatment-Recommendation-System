@@ -1,0 +1,80 @@
+
+--- load_model started ---
+Building UNet shell...
+UNet shell built.
+load_model complete. Device: cuda, Params: 31036481
+
+--- load_model started ---
+Building UNet shell...
+UNet shell built.
+load_model complete. Device: cuda, Params: 31036481
+
+--- load_model started ---
+Building UNet shell...
+UNet shell built.
+load_model complete. Device: cuda, Params: 31036481
+
+--- load_model started ---
+Building UNet shell...
+UNet shell built.
+load_model complete. Device: cuda, Params: 31036481
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cuda, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cuda, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260
+
+--- load_model started ---
+Building UNet shell...
+Building Classifier shell...
+Shells built.
+load_model complete. Device: cpu, Params: 42208260

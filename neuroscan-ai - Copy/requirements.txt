@@ -1,0 +1,11 @@
+flask
+torch
+torchvision
+numpy
+pillow
+matplotlib
+google-generativeai
+nibabel
+scikit-learn
+tqdm
+scipy
